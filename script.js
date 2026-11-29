@@ -44,18 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
-    // 5. Download CV Interactive Feedback
-    const cvBtn = document.getElementById("download-cv-btn");
-    const cvFeedback = document.getElementById("cv-feedback");
-    if (cvBtn && cvFeedback) {
-        cvBtn.addEventListener("click", () => {
-        cvFeedback.style.display = "block";
-        cvFeedback.innerHTML = '<i class="fas fa-check-circle me-1"></i> Preparing Chamindi_Dilshika_CV.pdf — connect your CV file path when ready.';
-        setTimeout(() => {
-            cvFeedback.style.display = "none";
-        }, 5000);
-        });
-    }
+
 
     // 6. Contact Form Submission Feedback
     // Initialize EmailJS
